@@ -127,14 +127,6 @@ nav_order: 7
       <div class="volunteer-blurb">Edge device software for real-time ultrasound computer vision</div>
       <div class="volunteer-more">Read more &rarr;</div>
     </div>
-    <div class="volunteer-card" onclick="document.getElementById('spot-santiago').hidden=false">
-      <div class="volunteer-photo"><div class="initials">DS</div></div>
-      <div class="volunteer-name">Dania Santiago</div>
-      <div class="volunteer-degree">B.S. Mathematics-Computer Science, UCSD</div>
-      <div class="volunteer-title">Embedded Software Engineering Assistant</div>
-      <div class="volunteer-blurb">Embedded software for edge AI field devices and data synchronization</div>
-      <div class="volunteer-more">Read more &rarr;</div>
-    </div>
     <div class="volunteer-card" onclick="document.getElementById('spot-tamayo').hidden=false">
       <div class="volunteer-photo"><img src="{{ '/assets/img/cassandra_tamayo.jpg' | relative_url }}" alt="Cassandra Tamayo"></div>
       <div class="volunteer-name">Cassandra Tamayo</div>
@@ -254,24 +246,6 @@ nav_order: 7
     <div class="spot-body">
       <div class="spot-badge">Abalone Edge AI</div>
       <p>Architects the software that allows headless edge devices to run real-time ultrasound computer vision for the Red Abalone vision project. Focuses on optimizing TensorRT models for the Jetson Orin Nano, building physical GPIO hardware integrations, and ensuring local data securely syncs back to the servers.</p>
-    </div>
-  </div>
-</div>
-
-<div class="spot-overlay" id="spot-santiago" hidden onclick="if(event.target===this)this.hidden=true">
-  <div class="spot-modal">
-    <button class="spot-close" onclick="this.closest('.spot-overlay').hidden=true">&times;</button>
-    <div class="spot-header">
-      <div class="spot-photo"><div class="initials">DS</div></div>
-      <div class="spot-info">
-        <h3>Dania Santiago</h3>
-        <div class="spot-title">Embedded Software Engineering Assistant, Abalone Edge AI Platform</div>
-        <div class="spot-edu">B.S. Mathematics-Computer Science, UCSD</div>
-      </div>
-    </div>
-    <div class="spot-body">
-      <div class="spot-badge">Abalone Edge AI</div>
-      <p>Supports the development and deployment of software for headless edge devices running real-time ultrasound computer vision in the field. Assists Lead Embedded Software Engineer with TensorRT model optimization for the Jetson Orin Nano, physical GPIO and hardware integrations, device testing and troubleshooting, and secure synchronization of locally collected data with remote servers.</p>
     </div>
   </div>
 </div>
