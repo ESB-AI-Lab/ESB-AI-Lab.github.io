@@ -1,51 +1,112 @@
 {% comment %}
-  Milestone gauge for the fundraiser in _data/fundraiser.yml.
-  The bar fills toward the next unmet milestone rather than the final goal, so
-  early progress stays visible (donors give more as a goal gets close).
+  Fundraiser gauge for the campaign in _data/fundraiser.yml.
+  The ring shows the amount raised out of the next milestone, so early progress
+  is visible. The thin bar below is the whole goal drawn to true scale, with a
+  tick at each milestone.
 {% endcomment %}
 {% assign f = site.data.fundraiser %}
 {% comment %}Tolerate "$1,250" or 1250.75 typed into the data file.{% endcomment %}
 {% assign raised = f.raised | append: '' | remove: '$' | remove: ',' | strip | plus: 0 | round %}
 {% assign goal = f.milestones | last %}
 {% assign next = goal %}
+{% assign stage = f.milestones | size | minus: 1 %}
 {% for m in f.milestones %}
-  {% if raised < m %}{% assign next = m %}{% break %}{% endif %}
+  {% if raised < m %}{% assign next = m %}{% assign stage = forloop.index0 %}{% break %}{% endif %}
 {% endfor %}
+{% assign ordinals = "first,second,third,fourth,fifth,sixth,seventh,eighth,ninth" | split: "," %}
+
 {% if raised >= goal %}
-  {% assign pct = 100 %}
+  {% assign ring_pct = 100 %}
+  {% assign goal_pct_txt = "100" %}
 {% else %}
-  {% assign pct = raised | times: 100 | divided_by: next %}
+  {% assign ring_pct = raised | times: 100.0 | divided_by: next | round: 1 %}
+  {% assign goal_pct = raised | times: 100.0 | divided_by: goal %}
+  {% comment %}Percent text rounds down so it never reads 100% before a target is met.{% endcomment %}
+  {% if goal_pct < 10 %}
+    {% assign goal_pct_txt = goal_pct | times: 10 | floor | divided_by: 10.0 %}
+  {% else %}
+    {% assign goal_pct_txt = goal_pct | floor %}
+  {% endif %}
 {% endif %}
+{% assign ring_pct_txt = raised | times: 100 | divided_by: next %}
+{% assign to_go = next | minus: raised %}
 
 {% capture raised_fmt %}{% include fundraiser_money.liquid n=raised %}{% endcapture %}
 {% capture next_fmt %}{% include fundraiser_money.liquid n=next %}{% endcapture %}
+{% capture goal_fmt %}{% include fundraiser_money.liquid n=goal %}{% endcapture %}
+{% capture to_go_fmt %}{% include fundraiser_money.liquid n=to_go %}{% endcapture %}
+{% assign raised_fmt = raised_fmt | strip %}
+{% assign next_fmt = next_fmt | strip %}
+{% assign goal_fmt = goal_fmt | strip %}
+{% assign to_go_fmt = to_go_fmt | strip %}
+
+{% if raised >= goal %}
+  {% capture toward %}raised. Goal reached!{% endcapture %}
+{% elsif next == goal %}
+  {% capture toward %}raised toward our ${{ goal_fmt }} goal{% endcapture %}
+{% else %}
+  {% capture toward %}raised toward our {{ ordinals[stage] }} milestone{% endcapture %}
+{% endif %}
 
 <div class="donate-gauge">
   {% if include.label %}<div class="donate-gauge-label">{{ include.label }}</div>{% endif %}
-  <div class="donate-gauge-head">
-    <span><strong>${{ raised_fmt | strip }}</strong> raised</span>
-    {% if raised >= goal %}
-      <span>Goal reached!</span>
-    {% elsif next == goal %}
-      <span>Goal: ${{ next_fmt | strip }}</span>
-    {% else %}
-      <span>Next milestone: ${{ next_fmt | strip }}</span>
-    {% endif %}
+  <div class="donate-gauge-ringrow">
+    <div
+      class="donate-gauge-ring"
+      style="--p: {{ ring_pct }}%;"
+      role="progressbar"
+      aria-valuemin="0"
+      aria-valuemax="{{ next }}"
+      aria-valuenow="{{ raised }}"
+      aria-label="{% if raised >= goal %}${{ raised_fmt }} {{ toward }}{% else %}${{ raised_fmt }} of ${{ next_fmt }} {{ toward }}{% endif %}"
+    >
+      <div class="donate-gauge-ring-center">
+        {% if raised >= goal %}
+          <strong>Done!</strong>
+        {% else %}
+          <strong>${{ to_go_fmt }}</strong><small>to go</small>
+        {% endif %}
+      </div>
+    </div>
+    <div class="donate-gauge-ringtext">
+      {% if raised >= goal %}
+        <div class="donate-gauge-amount">${{ raised_fmt }}</div>
+      {% else %}
+        <div class="donate-gauge-amount">${{ raised_fmt }} of ${{ next_fmt }}</div>
+      {% endif %}
+      <div>{{ toward }}</div>
+      {% if raised < goal %}<div class="donate-gauge-sub">{{ ring_pct_txt }}% of the way there</div>{% endif %}
+    </div>
+  </div>
+
+  <div class="donate-gauge-goalhead">
+    <span class="donate-gauge-cap">Campaign goal</span>
+    <span>{{ goal_pct_txt }}% of ${{ goal_fmt }}</span>
   </div>
   <div
     class="donate-gauge-track"
     role="progressbar"
     aria-valuemin="0"
-    aria-valuemax="{{ next }}"
+    aria-valuemax="{{ goal }}"
     aria-valuenow="{{ raised }}"
-    aria-label="${{ raised_fmt | strip }} raised toward ${{ next_fmt | strip }}"
+    aria-label="${{ raised_fmt }} raised toward the ${{ goal_fmt }} goal"
   >
-    <div class="donate-gauge-fill" style="width: {{ pct }}%;"></div>
+    <div class="donate-gauge-fill" style="width: {% if raised >= goal %}100{% else %}{{ goal_pct | round: 2 }}{% endif %}%;"></div>
+    {% for m in f.milestones %}
+      {% unless forloop.last %}
+        {% assign pos = m | times: 100.0 | divided_by: goal | round: 2 %}
+        <span class="donate-gauge-tick{% if raised >= m %} is-reached{% endif %}" style="left: {{ pos }}%;"></span>
+      {% endunless %}
+    {% endfor %}
   </div>
   <div class="donate-gauge-milestones">
     {% for m in f.milestones %}
-      {% assign k = m | divided_by: 1000 %}
-      <span class="donate-gauge-dot{% if raised >= m %} is-reached{% endif %}">${{ k }}k{% if forloop.last %} goal{% endif %}</span>
+      {% assign pos = m | times: 100.0 | divided_by: goal | round: 2 %}
+      {% comment %}Milestones in the first 15% of the bar get a tick but no label; their labels would collide.{% endcomment %}
+      {% if pos >= 15 %}
+        {% assign k = m | divided_by: 1000 %}
+        <span class="donate-gauge-dot{% if raised >= m %} is-reached{% endif %}" style="left: {{ pos }}%;">${{ k }}k{% if forloop.last %} goal{% endif %}</span>
+      {% endif %}
     {% endfor %}
   </div>
   <div class="donate-gauge-updated">Updated {{ f.updated | date: '%b %-d, %Y' }}</div>
