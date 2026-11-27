@@ -48,7 +48,8 @@
   {% capture toward %}raised toward our {{ ordinals[stage] }} milestone{% endcapture %}
 {% endif %}
 
-<div class="donate-gauge">
+{% comment %}mathjax_ignore: the site loads MathJax, which typesets text between two $ signs ("$401 of $1,000") as math.{% endcomment %}
+<div class="donate-gauge mathjax_ignore">
   {% if include.label %}<div class="donate-gauge-label">{{ include.label }}</div>{% endif %}
   <div class="donate-gauge-ringrow">
     <div
