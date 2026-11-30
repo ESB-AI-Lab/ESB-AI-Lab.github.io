@@ -44,6 +44,22 @@ nav_order: 9
       </div>
       <span class="donate-method-arrow">&#8594;</span>
     </a>
+    <a href="https://www.every.org/esb-ai-lab?code=a97e939d#/donate/daf/" class="donate-method">
+      <div class="donate-method-icon daf">DAF</div>
+      <div class="donate-method-text">
+        <h3>Give from a Donor-Advised Fund</h3>
+        <img src="{{ '/assets/img/dafpay.svg' | relative_url }}" alt="DAFpay" class="dafpay-logo">
+      </div>
+      <span class="donate-method-arrow">&#8594;</span>
+    </a>
+    <a href="https://www.every.org/esb-ai-lab?code=a97e939d#/donate" class="donate-method">
+      <div class="donate-method-icon every">+</div>
+      <div class="donate-method-text">
+        <h3>More Ways to Give</h3>
+        <p>Other payment methods through Every.org</p>
+      </div>
+      <span class="donate-method-arrow">&#8594;</span>
+    </a>
   </div>
 </div>
 

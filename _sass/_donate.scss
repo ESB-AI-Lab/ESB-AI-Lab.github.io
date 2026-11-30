@@ -116,6 +116,28 @@
       color: #6d1ed4;
       font-weight: 700;
     }
+
+    &.daf {
+      background: var(--global-tip-block-bg);
+      color: var(--global-theme-color);
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    &.every {
+      background: var(--global-tip-block-bg);
+      color: var(--global-theme-color);
+      font-size: 1.4rem;
+      font-weight: 700;
+    }
+  }
+
+  .dafpay-logo {
+    display: block;
+    height: 16px;
+    width: auto;
+    max-width: 100%;
+    margin-top: 0.3rem;
   }
 
   .zelle-method {
@@ -476,6 +498,11 @@ html[data-theme="dark"] .donate-page {
 
   .donate-zero-tag {
     color: #6abf8a;
+  }
+
+  // The DAFpay wordmark is solid black; invert it so it reads on dark cards.
+  .dafpay-logo {
+    filter: invert(1);
   }
 
   .donate-bottom-card {
