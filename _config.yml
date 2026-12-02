@@ -17,7 +17,7 @@ keywords: bioinformatics, machine learning, genomics, AI, conservation, computat
 lang: en
 icon: 🧬
 
-url: https://esb-ai-lab.github.io
+url: https://esbailab.org
 baseurl: # leave blank for user/org pages
 last_updated: true
 impressum_path:
@@ -57,7 +57,7 @@ max_width: 930px
 
 serve_og_meta: true
 serve_schema_org: true
-og_image:
+og_image: https://esbailab.org/assets/img/esb-logo.png
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
