@@ -127,6 +127,13 @@ nav_order: 7
       <div class="volunteer-blurb">Edge device software for real-time ultrasound computer vision</div>
       <div class="volunteer-more">Read more &rarr;</div>
     </div>
+    <div class="volunteer-card" onclick="document.getElementById('spot-mukherjee').hidden=false">
+      <div class="volunteer-photo"><div class="initials">SM</div></div>
+      <div class="volunteer-name">Syna Mukherjee</div>
+      <div class="volunteer-title">Machine Learning Associate</div>
+      <div class="volunteer-blurb">Machine learning for avocado and abalone computer vision</div>
+      <div class="volunteer-more">Read more &rarr;</div>
+    </div>
     <div class="volunteer-card" onclick="document.getElementById('spot-perez').hidden=false">
       <div class="volunteer-photo"><div class="initials">GP</div></div>
       <div class="volunteer-name">Gabriel Perez</div>
@@ -253,6 +260,22 @@ nav_order: 7
     <div class="spot-body">
       <div class="spot-badge">Abalone Edge AI</div>
       <p>Architects the software that allows headless edge devices to run real-time ultrasound computer vision for the Red Abalone vision project. Focuses on optimizing TensorRT models for the Jetson Orin Nano, building physical GPIO hardware integrations, and ensuring local data securely syncs back to the servers.</p>
+    </div>
+  </div>
+</div>
+
+<div class="spot-overlay" id="spot-mukherjee" hidden onclick="if(event.target===this)this.hidden=true">
+  <div class="spot-modal">
+    <button class="spot-close" onclick="this.closest('.spot-overlay').hidden=true">&times;</button>
+    <div class="spot-header">
+      <div class="spot-photo"><div class="initials">SM</div></div>
+      <div class="spot-info">
+        <h3>Syna Mukherjee</h3>
+        <div class="spot-title">Volunteer Machine Learning Associate</div>
+      </div>
+    </div>
+    <div class="spot-body">
+      <p>At ESB AI Lab, Syna is developing machine learning models for the lab's avocado and abalone computer vision projects.</p>
     </div>
   </div>
 </div>
