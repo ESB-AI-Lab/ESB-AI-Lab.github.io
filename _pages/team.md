@@ -278,6 +278,7 @@ nav_order: 7
       </div>
     </div>
     <div class="spot-body">
+      <div class="spot-badge">AvoVision</div> <div class="spot-badge">AbaloneVision</div>
       <p>Syna holds a bachelor's degree in Applied Mathematics with minors in Computer Science and Economics. At ESB AI Lab, Syna is developing machine learning models for the lab's avocado and abalone computer vision projects.</p>
     </div>
   </div>
@@ -295,6 +296,7 @@ nav_order: 7
       </div>
     </div>
     <div class="spot-body">
+      <div class="spot-badge">AvoVision</div> <div class="spot-badge">AbaloneVision</div>
       <p>Gabriel is a senior studying Data Science. At ESB AI Lab he is developing machine learning models for the lab's avocado and abalone computer vision projects.</p>
     </div>
   </div>
