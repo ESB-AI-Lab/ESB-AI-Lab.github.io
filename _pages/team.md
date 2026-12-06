@@ -130,6 +130,7 @@ nav_order: 7
     <div class="volunteer-card" onclick="document.getElementById('spot-mukherjee').hidden=false">
       <div class="volunteer-photo"><div class="initials">SM</div></div>
       <div class="volunteer-name">Syna Mukherjee</div>
+      <div class="volunteer-degree">Bachelor's, Applied Mathematics</div>
       <div class="volunteer-title">Machine Learning Associate</div>
       <div class="volunteer-blurb">Machine learning for avocado and abalone computer vision</div>
       <div class="volunteer-more">Read more &rarr;</div>
@@ -137,6 +138,7 @@ nav_order: 7
     <div class="volunteer-card" onclick="document.getElementById('spot-perez').hidden=false">
       <div class="volunteer-photo"><div class="initials">GP</div></div>
       <div class="volunteer-name">Gabriel Perez</div>
+      <div class="volunteer-degree">Data Science, senior</div>
       <div class="volunteer-title">Machine Learning Associate</div>
       <div class="volunteer-blurb">Machine learning for avocado and abalone computer vision</div>
       <div class="volunteer-more">Read more &rarr;</div>
@@ -272,10 +274,11 @@ nav_order: 7
       <div class="spot-info">
         <h3>Syna Mukherjee</h3>
         <div class="spot-title">Volunteer Machine Learning Associate</div>
+        <div class="spot-edu">Bachelor's, Applied Mathematics</div>
       </div>
     </div>
     <div class="spot-body">
-      <p>At ESB AI Lab, Syna is developing machine learning models for the lab's avocado and abalone computer vision projects.</p>
+      <p>Syna holds a bachelor's degree in Applied Mathematics with minors in Computer Science and Economics. At ESB AI Lab, Syna is developing machine learning models for the lab's avocado and abalone computer vision projects.</p>
     </div>
   </div>
 </div>
@@ -288,10 +291,11 @@ nav_order: 7
       <div class="spot-info">
         <h3>Gabriel Perez</h3>
         <div class="spot-title">Volunteer Machine Learning Associate</div>
+        <div class="spot-edu">Data Science, senior</div>
       </div>
     </div>
     <div class="spot-body">
-      <p>At ESB AI Lab he is developing machine learning models for the lab's avocado and abalone computer vision projects.</p>
+      <p>Gabriel is a senior studying Data Science. At ESB AI Lab he is developing machine learning models for the lab's avocado and abalone computer vision projects.</p>
     </div>
   </div>
 </div>
