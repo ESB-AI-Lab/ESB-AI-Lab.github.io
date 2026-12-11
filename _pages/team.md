@@ -111,6 +111,14 @@ nav_order: 7
   <div class="team-sdesc">Researchers and professionals contributing their expertise to our programs.</div>
 
   <div class="volunteer-grid">
+    <div class="volunteer-card" onclick="document.getElementById('spot-cho').hidden=false">
+      <div class="volunteer-photo"><div class="initials">EC</div></div>
+      <div class="volunteer-name">Eunice Cho</div>
+      <div class="volunteer-degree">B.S. Data Science, UCSD</div>
+      <div class="volunteer-title">AI Research Associate, Genomics</div>
+      <div class="volunteer-blurb">AI models for haplotype phasing</div>
+      <div class="volunteer-more">Read more &rarr;</div>
+    </div>
     <div class="volunteer-card" onclick="document.getElementById('spot-gonzalez').hidden=false">
       <div class="volunteer-photo"><img src="{{ '/assets/img/rodolfo_gonzalez.jpg' | relative_url }}" alt="Rodolfo Gonzalez"></div>
       <div class="volunteer-name">Rodolfo Gonzalez</div>
@@ -125,14 +133,6 @@ nav_order: 7
       <div class="volunteer-degree">B.S. Computer Engineering, UCSD</div>
       <div class="volunteer-title">Lead Embedded Software Engineer</div>
       <div class="volunteer-blurb">Edge device software for real-time ultrasound computer vision</div>
-      <div class="volunteer-more">Read more &rarr;</div>
-    </div>
-    <div class="volunteer-card" onclick="document.getElementById('spot-mukherjee').hidden=false">
-      <div class="volunteer-photo"><div class="initials">SM</div></div>
-      <div class="volunteer-name">Syna Mukherjee</div>
-      <div class="volunteer-degree">B.S. Applied Mathematics, UCSD</div>
-      <div class="volunteer-title">Machine Learning Associate</div>
-      <div class="volunteer-blurb">Machine learning for avocado and abalone computer vision</div>
       <div class="volunteer-more">Read more &rarr;</div>
     </div>
     <div class="volunteer-card" onclick="document.getElementById('spot-perez').hidden=false">
@@ -230,6 +230,24 @@ nav_order: 7
 </div>
 
 <!-- Spotlight Modals -->
+<div class="spot-overlay" id="spot-cho" hidden onclick="if(event.target===this)this.hidden=true">
+  <div class="spot-modal">
+    <button class="spot-close" onclick="this.closest('.spot-overlay').hidden=true">&times;</button>
+    <div class="spot-header">
+      <div class="spot-photo"><div class="initials">EC</div></div>
+      <div class="spot-info">
+        <h3>Eunice Cho</h3>
+        <div class="spot-title">Volunteer AI Research Associate, Genomics</div>
+        <div class="spot-edu">B.S. Data Science, UCSD</div>
+      </div>
+    </div>
+    <div class="spot-body">
+      <div class="spot-badge">Haplotype Phasing</div>
+      <p>Eunice holds a B.S. in Data Science from UCSD. At ESB AI Lab, she is building AI models for haplotype phasing using hidden Markov models (HMMs), expectation-maximization (EM), and deep learning.</p>
+    </div>
+  </div>
+</div>
+
 <div class="spot-overlay" id="spot-gonzalez" hidden onclick="if(event.target===this)this.hidden=true">
   <div class="spot-modal">
     <button class="spot-close" onclick="this.closest('.spot-overlay').hidden=true">&times;</button>
@@ -262,24 +280,6 @@ nav_order: 7
     <div class="spot-body">
       <div class="spot-badge">Abalone Edge AI</div>
       <p>Architects the software that allows headless edge devices to run real-time ultrasound computer vision for the Red Abalone vision project. Focuses on optimizing TensorRT models for the Jetson Orin Nano, building physical GPIO hardware integrations, and ensuring local data securely syncs back to the servers.</p>
-    </div>
-  </div>
-</div>
-
-<div class="spot-overlay" id="spot-mukherjee" hidden onclick="if(event.target===this)this.hidden=true">
-  <div class="spot-modal">
-    <button class="spot-close" onclick="this.closest('.spot-overlay').hidden=true">&times;</button>
-    <div class="spot-header">
-      <div class="spot-photo"><div class="initials">SM</div></div>
-      <div class="spot-info">
-        <h3>Syna Mukherjee</h3>
-        <div class="spot-title">Volunteer Machine Learning Associate</div>
-        <div class="spot-edu">B.S. Applied Mathematics, UCSD</div>
-      </div>
-    </div>
-    <div class="spot-body">
-      <div class="spot-badge">AvoVision</div> <div class="spot-badge">AbaloneVision</div>
-      <p>Syna holds a B.S. in Applied Mathematics from UCSD with minors in Computer Science and Economics. At ESB AI Lab, Syna is developing machine learning models for the lab's avocado and abalone computer vision projects.</p>
     </div>
   </div>
 </div>
