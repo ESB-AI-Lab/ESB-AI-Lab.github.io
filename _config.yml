@@ -523,9 +523,9 @@ third_party_libraries:
 # Get external JSON data
 # -----------------------------------------------------------------------------
 
-jekyll_get_json:
-  - data: resume
-    json: assets/json/resume.json
+# Empty on purpose: assets/json/resume.json is the al-folio Albert Einstein
+# demo, and the CV layout prefers it over _data/cv.yml whenever it is loaded.
+jekyll_get_json: []
 
 jsonresume:
   - basics
