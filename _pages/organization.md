@@ -79,7 +79,7 @@ nav_order: 1
       <h3>At a Glance</h3>
       <div class="org-fact-row">
         <span class="org-fact-label">Type</span>
-        <span class="org-fact-value">Nonprofit PBC</span>
+        <span class="org-fact-value">California Nonprofit Public Benefit Corporation</span>
       </div>
       <div class="org-fact-row">
         <span class="org-fact-label">IRS Status</span>
