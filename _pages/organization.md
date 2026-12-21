@@ -158,4 +158,46 @@ nav_order: 1
   </div>
 </div>
 
+
+<!-- Funded Research -->
+<div class="org-research-section mathjax_ignore">
+  <div class="org-eyebrow">Funding</div>
+  <div class="org-stitle">Funded Research</div>
+  <div class="org-research-grid">
+    <div class="org-research-card c-aqua">
+      <div class="research-num">2026 - 2027</div>
+      <h4>California Avocado Commission</h4>
+      <p>A genetic survey for discovery of markers to distinguish between Hass and Carmen/Mendez avocados. Principal Investigators: Edwin Solares (grant writer), Mary Lu Arpaia and Peggy Mauk. Prime award to UC Riverside (CAC-65330-000-00), $58,232, with a $36,184 subaward to ESB AI Lab</p>
+    </div>
+  </div>
+</div>
+
+<!-- Edwin Solares's previous funded research -->
+<div class="org-research-section mathjax_ignore">
+  <div class="org-eyebrow">Principal Investigator</div>
+  <div class="org-stitle">Edwin Solares's Previous Funded Research</div>
+  <div class="org-research-grid">
+    <div class="org-research-card c-aqua">
+      <div class="research-num">2025 - 2028</div>
+      <h4>USDA NIFA Western Regional Aquaculture Center</h4>
+      <p>Reducing costs in sturgeon aquaculture: AI-assisted sex determination and strategic innovations. Lead PI and grant writer. $465,851</p>
+    </div>
+    <div class="org-research-card c-aqua">
+      <div class="research-num">2024</div>
+      <h4>California Climate Action, Resilience, and Environmental Sustainability</h4>
+      <p>Lead PI and grant writer. $50,000</p>
+    </div>
+    <div class="org-research-card c-aqua">
+      <div class="research-num">2023 - 2024</div>
+      <h4>Eurosemillas Industry Sub-award</h4>
+      <p>AI in Avocado Scion Program. Co-PI and grant writer. $83,610 sub-award of a $429,001 award within a larger $2.9M grant</p>
+    </div>
+    <div class="org-research-card c-aqua">
+      <div class="research-num">2018 - 2024</div>
+      <h4>NSF ACCESS and XSEDE Computing Allocations</h4>
+      <p>Six allocations for genome assembly, structural variant detection, avocado population genomics and teaching big data on the San Diego Supercomputer Center. Lead PI on five, Co-PI on one. $25,921 in total</p>
+    </div>
+  </div>
+</div>
+
 </div>
