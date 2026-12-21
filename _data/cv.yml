@@ -45,7 +45,7 @@
     year: 2021 - 2023
     description:
     - 'Mentors: Patrice Koehl (CS) and Jeffrey Ross-Ibarra (Population Genomics)'
-    - $122,602 fellowship with $425,000 hiring incentive
+    - '<span class="mathjax_ignore">$122,602 fellowship with $425,000 hiring incentive</span>'
 - title: Fellowships & Scholarships
   type: time_table
   contents:
@@ -84,7 +84,7 @@
     - California Climate Action, Resilience, and Environmental Sustainability. Lead PI & Writer ($50,000)
   - year: 2023 - 2024
     items:
-    - 'Eurosemillas Industry Grant Sub-award: AI in Avocado Scion Program. Co-PI & Writer. Full award: $429,001 of a larger $2.9M grant (Sub-award: $83,610)'
+    - '<span class="mathjax_ignore">Eurosemillas Industry Grant Sub-award: AI in Avocado Scion Program. Co-PI & Writer. Full award: $429,001 of a larger $2.9M grant (Sub-award: $83,610)</span>'
     - 'NSF ACCESS Explore Allocation: Teaching and Training Big Data on a High Performance Computing Platform in the Classroom using Spark on the San Diego Super Computing Cluster. Lead PI & Writer ($1,339)'
     - 'NSF ACCESS Discover Allocation: Species Rescue and Rapid Low Cost Assembly of Food for Structural Variant Detection using Artificial Intelligence. Lead PI & Writer ($8,225)'
   - year: 2020 - 2023
