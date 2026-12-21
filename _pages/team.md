@@ -22,7 +22,7 @@ nav_order: 7
         <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Edwin Solares">
         <div class="portrait-overlay">
           <h3><a href="https://edwinsolares.com">Edwin Alberto Solares, Ph.D.</a></h3>
-          <div class="p-role">Founder, President & Executive Director</div>
+          <div class="p-role">Founder, President, Executive Director & Principal Investigator</div>
           <div class="p-class">Class III</div>
         </div>
       </div>
