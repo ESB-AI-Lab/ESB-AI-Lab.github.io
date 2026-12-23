@@ -141,6 +141,9 @@
 - title: Conference Talks
   type: time_table
   contents:
+  - title: 'Reducing costs in sturgeon aquaculture: AI-assisted sex determination and strategic innovations'
+    maindescription: 'Western Regional Aquaculture Center (WRAC) Board Meeting, Boise, ID. Project Update and Funding Renewal Presentation'
+    year: '2026'
   - title: Insights into the genetic contributors of flowering and recent clonal variants in avocado for creation of a more sustainable avocado
     maindescription: 'University of California Santa Cruz: Next Wave of Faculty in Genomics. Invited Speaker'
     year: '2023'
@@ -171,6 +174,9 @@
 - title: Invited Talks
   type: time_table
   contents:
+  - title: 'Artificial intelligence for scalable production and conservation in aquaculture: non-invasive sex determination in <i>Haliotis rufescens</i> and <i>Acipenser transmontanus</i>'
+    maindescription: '53rd U.S.-Japan Natural Resources (UJNR) Aquaculture Panel Scientific Symposium, NOAA Office of Aquaculture, Baltimore, MD. Invited Speaker'
+    year: '2026'
   - title: 'First-Generation and Guatemalan American: My Path from the Barrio to Teaching AI at UC San Diego'
     maindescription: Neurocrine Biosciences
     year: '2025'
