@@ -43,6 +43,7 @@ nav_order: 1
         <div class="org-member-info">
           <h4>Edwin Alberto Solares, Ph.D.</h4>
           <p>President / Executive Director / Principal Investigator</p>
+          <p><a href="mailto:edwin@esbailab.org">edwin@esbailab.org</a></p>
         </div>
         <div class="org-member-class">Class III</div>
       </div>

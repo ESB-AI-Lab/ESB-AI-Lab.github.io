@@ -17,7 +17,7 @@ nav_order: 7
 
   <div class="portrait-grid">
 
-    <div class="portrait-card">
+    <div class="portrait-card" id="edwin-solares">
       <div class="portrait-photo">
         <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Edwin Solares">
         <div class="portrait-overlay">
@@ -35,6 +35,7 @@ nav_order: 7
           B.S. Biomedical Computing, UC Irvine (2014)
         </p>
         <div class="portrait-links">
+          <a href="mailto:edwin@esbailab.org">edwin@esbailab.org</a>
           <a href="https://scholar.google.com/citations?user=uhDHFV4AAAAJ">Google Scholar</a>
           <a href="https://orcid.org/0000-0002-3220-4927">ORCID</a>
           <a href="https://github.com/ESB-AI-Lab">GitHub</a>
