@@ -27,7 +27,7 @@ nav_order: 7
         </div>
       </div>
       <div class="portrait-body">
-        <p class="portrait-bio">Computational biologist and AI researcher. Previously Lecturer at UC San Diego (Computer Science & Engineering, Halicioglu Data Science Institute). His research has been published in <em>Nature Plants</em>, <em>PNAS</em>, <em>Genome Research</em>, and other leading journals.</p>
+        <p class="portrait-bio">Computational biologist and AI researcher. Lecturer at UC San Diego's Halicioglu Data Science Institute (MSDS program); previously Lecturer in Computer Science & Engineering. His research has been published in <em>Nature Plants</em>, <em>PNAS</em>, <em>Genome Research</em>, and other leading journals.</p>
         <div class="portrait-edu-label">Education</div>
         <p class="portrait-edu">
           Ph.D. Ecology & Evolutionary Biology, UC Irvine (2021)<br>
