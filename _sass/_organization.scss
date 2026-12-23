@@ -89,7 +89,7 @@
     @media (max-width: 768px) {
       grid-template-columns: 1fr;
 
-      .org-sidebar { order: -1; }
+      .org-sidebar { order: -1; position: static; }
     }
   }
 
