@@ -53,7 +53,7 @@ nav_order: 7
         </div>
       </div>
       <div class="portrait-body">
-        <p class="portrait-bio">Marine biogeochemist at UC Santa Cruz. Her research focuses on surface particulate organic matter, community composition, and phytoplankton physiology. Utilizing field observations, laboratory experiments, and modeling techniques to address climate change impacts on deoxygenation and hypoxia. Founding board member of ESB AI Lab.</p>
+        <p class="portrait-bio">Marine biogeochemist and Assistant Professor of Ocean Sciences at UC Santa Cruz. Her research focuses on surface particulate organic matter, community composition, and phytoplankton physiology. Utilizing field observations, laboratory experiments, and modeling techniques to address climate change impacts on deoxygenation and hypoxia. Founding board member of ESB AI Lab.</p>
         <div class="portrait-edu-label">Education</div>
         <p class="portrait-edu">
           Ph.D. Ecology & Evolutionary Biology, UC Irvine (2019)<br>
