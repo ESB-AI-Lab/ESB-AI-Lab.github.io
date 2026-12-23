@@ -103,7 +103,7 @@ nav_order: 1
         <span class="org-fact-value">Jul 1 - Jun 30</span>
       </div>
       <div class="org-fact-row">
-        <span class="org-fact-label">Overhead</span>
+        <span class="org-fact-label">Grant Overhead</span>
         <span class="org-fact-value">20%</span>
       </div>
     </div>
